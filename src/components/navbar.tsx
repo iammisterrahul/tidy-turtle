@@ -5,7 +5,6 @@ import Link from "next/link"
 import { Menu, X } from "lucide-react"
 import Image from "next/image"
 import { usePathname } from "next/navigation"
-import Logo from "@/icons/logo"
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
@@ -16,7 +15,10 @@ export default function Navbar() {
       setIsScrolled(window.scrollY > 0)
     }
 
-    window.addEventListener("scroll", handleScroll)
+    // Initialize on mount to handle refresh after scrolling
+    handleScroll()
+
+    window.addEventListener("scroll", handleScroll, { passive: true })
     return () => window.removeEventListener("scroll", handleScroll)
   }, [])
 
@@ -40,8 +42,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between px-6 py-3 md:px-8 md:py-4">
           {/* Logo */}
           <Link href="/" className={`font-bold text-md md:text-xl hover:text-primary transition-colors flex items-center gap-2 justify-center ${isScrolled ? "text-white" : "text-foreground"}`}>
-            {/* <Image src="/images/logo.png" alt="Logo" className="w-10 h-10" width={120} height={40} /> */}
-            <Logo className="size-10" />
+            <Image src="/images/logo.png" alt="Logo" className="w-10 h-10" width={120} height={40} />
             {'The Tidy Turtle'}
           </Link>
 
