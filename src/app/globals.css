@@ -22,5 +22,36 @@
 body {
   /* background: var(--background); */
   color: var(--foreground);
+  scroll-behavior: smooth;
   /* font-family: var(--font-times); */
+}
+
+/* Global sleek, pill-style scrollbars */
+* {
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: var(--foreground) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--foreground);
+  border-radius: 9999px; /* pill */
+  border: 2px solid transparent;
+  background-clip: content-box; /* slimmer, sleek look */
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in oklab, var(--foreground) 85%, white);
+}
+
+*::-webkit-scrollbar-corner {
+  background: transparent;
 }

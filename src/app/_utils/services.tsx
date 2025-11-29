@@ -17,15 +17,18 @@ const Services = () => {
 		}
 	]
   return (
-    <div className='container m-auto py-20 grid grid-cols-3 gap-5'>
+    <div className='container m-auto py-20 grid grid-cols-1 mx-auto md:grid-cols-3 lg:grid-cols-3 gap-5'>
 			{
 				servicesContent.map((service, index) => (
-					<div key={index} className='flex flex-col border w-full rounded-xl p-6 gap-4 shadow-xl hover:shadow-lg transition-shadow hover:scale-[1.02] duration-300'>
+					<div key={index} className='flex flex-col w-11/12 mx-auto md:w-full rounded-[30px] group p-6 gap-2 shadow-xl hover:shadow-2xl hover:bg-linear-to-r hover:from-background hover:via-background/20 hover:to-transparent hover:scale-[1.02] transition-all duration-300'>
 						<div className='flex justify-end'>
 							<Image src='/images/svg/star.svg' alt='checkmark' width={30} height={30} className='object-contain size-10 mb-2' />
 						</div>
-						<h2 className='font-[objectivity] font-normal text-2xl mb-4'>{service.title}</h2>
+						<h2 className='font-[objectivity] font-normal text-lg md:text-2xl ml-4'>{service.title}</h2>
 						<p className='font-[objectivity] text-xs text-foreground/80'>{service.description}</p>
+						<div className='flex justify-end'>
+							<Image src='/images/svg/arrow.svg' alt='arrow' width={30} height={30} className='object-contain size-10 group-hover:translate-x-1 transition-transform' />
+						</div>
 					</div>
 				))
 			}
