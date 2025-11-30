@@ -33,10 +33,10 @@ export default function Navbar() {
 
 
   return (
-    <nav className={`fixed top-0 left-0 right-0 z-50 font-[objectivity]`}>
+    <nav className={`fixed whitespace-nowrap top-0 left-0 right-0 z-50 font-[objectivity]`}>
       <div
         className={`transition-all duration-300 ${
-          isScrolled ? "bg-black text-white" : "rounded-full bg-background/80 backdrop-blur-md shadow-lg scale-95  border border-border/40 container w-full mx-auto my-4"
+          isScrolled ? "bg-black text-white" : "rounded-2xl xl:rounded-full bg-background/80 backdrop-blur-md shadow-lg scale-95 transition-all  border border-border/40 container w-full mx-auto my-4"
         }`}
       >
         <div className="flex items-center justify-between px-6 py-3 md:px-8 md:py-4">
@@ -48,7 +48,7 @@ export default function Navbar() {
 
           {/* Desktop Navigation */}
           <div className="flex items-center justify-center gap-3">
-          <div className="hidden md:flex items-center gap-1">
+          <div className="hidden xl:flex items-center gap-1">
             {navItems.map((item) => (
               <Link
                 key={item.label}
@@ -62,14 +62,14 @@ export default function Navbar() {
 
           {/* CTA and Mobile Menu */}
           <div className="flex items-center gap-3">
-            <button className={`hidden bg-background text-md text-foreground md:inline-block md:text-lg px-6 py-2 bg-primary text-primary-foreground rounded-full font-medium text-sm hover:opacity-90 transition-opacity ${isScrolled ? 'bg-background text-foreground' : 'bg-black text-white'}`}>
+            <button className={`hidden bg-background text-md text-foreground xl:inline-block md:text-lg px-6 py-2 bg-primary text-primary-foreground rounded-full font-medium text-sm hover:opacity-90 transition-opacity ${isScrolled ? 'bg-background text-foreground' : 'bg-black text-white'}`}>
               Contact Us
             </button>
 
             {/* Mobile Menu Button */}
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="md:hidden p-2 hover:bg-secondary/50 rounded-full transition-colors"
+              className="xl:hidden p-2 hover:bg-secondary/50 rounded-full transition-colors"
               aria-label="Toggle menu"
             >
               {isOpen ? <X size={24} /> : <Menu size={24} />}
@@ -80,7 +80,7 @@ export default function Navbar() {
 
         {/* Mobile Navigation */}
         {isOpen && (
-          <div className="md:hidden border-t border-border/40 px-6 py-4 space-y-2">
+          <div className="xl:hidden border-t border-border/40 px-6 py-4 space-y-2 animate-in slide-in-from-top duration-300">
             {navItems.map((item) => (
               <Link
                 key={item.label}
@@ -92,7 +92,7 @@ export default function Navbar() {
               </Link>
             ))}
             <button className="w-full mt-4 px-6 py-2 bg-primary text-primary-foreground rounded-full font-medium text-sm hover:opacity-90 transition-opacity">
-              Get Started
+              Contact Us
             </button>
           </div>
         )}
