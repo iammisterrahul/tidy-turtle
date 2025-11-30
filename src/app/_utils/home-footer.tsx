@@ -1,0 +1,65 @@
+import Image from 'next/image'
+import Link from 'next/link'
+import React, { Fragment } from 'react'
+
+const HomeFooter = () => {
+  return (
+    <Fragment>
+    <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 items-start justify-center my-10 px-3 md:px-0 mx-auto container gap-3 font-[objectivity]'>
+        <div className='bg-background rounded-[30px] p-8'>
+            <h3 className='text-xl xl:text-2xl text-white'>SERVICES</h3>
+            <div className='flex flex-row items-center justify-between pt-3'>
+                <div className='grid grid-rows-4 gap-2 text-sm'>
+                    <span>House Cleaning</span>
+                    <span>Office Cleaning</span>
+                    <span>Apartment Cleaning</span>
+                    <span>Dusting & Mopping</span>
+                </div>
+                <div className='grid grid-rows-4 gap-2 text-sm'>
+                    <span>House Cleaning</span>
+                    <span>Office Cleaning</span>
+                    <span>Apartment Cleaning</span>
+                    <span>Dusting & Mopping</span>
+                </div>
+            </div>
+        </div>
+        <div className='rounded-[30px] p-8 justify-self-start md:justify-self-center'>
+            <h3 className='text-xl xl:text-2xl text-background'>CONTACT INFO</h3>
+            <p className='pt-3 text-sm'>
+                Door no-5D 5th Floor, BCG Residency tower, <br />
+                Seaport - Airport Rd, opp. to CSEZ, Kakkanad, <br />
+                Kochi, Kerala 682037 <br />
+                <a href="mailto:info@thetidyturtle.com">info@thetidyturtle.com</a> <br />
+                <a href="tel:+918606201067">+91 860 620 1067</a>
+            </p>
+        </div>
+        <div className='rounded-[30px] p-8 justify-self-start md:justify-self-center lg:justify-self-end'>
+            <h3 className='text-xl xl:text-2xl text-background'>COMPANY INFO</h3>
+            <Link href="/about-us" className='block pt-3 text-sm'>
+                About Us
+            </Link>
+            <Link href="/contact-us" className='block pt-3 text-sm'>
+                Contact Us
+            </Link>
+            <div className='flex flex-row items-center justify-start'>
+                <a href="https://www.facebook.com" target='_blank'>
+                    <Image src="/images/svg/facebook.svg" alt="facebook" width={24} height={24} className='object-contain size-6 mt-4 mr-4 cursor-pointer' />
+                </a>
+                <a href="https://www.instagram.com" target='_blank'>
+                    <Image src="/images/svg/instagram.svg" alt="instagram" width={24} height={24} className='object-contain size-6 mt-4 mr-4 cursor-pointer' />
+                </a>
+                <a href="https://www.linkedin.com" target='_blank'>
+                    <Image src="/images/svg/linkedin.svg" alt="linkedin" width={24} height={24} className='object-contain size-6 mt-4 mr-4 cursor-pointer' />
+                </a>
+            </div>
+            
+        </div>
+    </div>
+    <div className='font-[objectivity] text-center'>
+        © 2025 The Tidy Turtle. All rights reserved.
+    </div>
+    </Fragment>
+  )
+}
+
+export default HomeFooter
