@@ -1,12 +1,10 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import React, { Fragment } from 'react'
+import { Fragment } from 'react'
 
-const HomeFooter = () => {
-  return (
-    <Fragment>
-    <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 items-start justify-center my-10 px-3 md:px-0 mx-auto container gap-3 font-[objectivity]'>
-        <div className='bg-background rounded-[30px] p-8'>
+const ServiceList = () => {
+        return(
+            <div className='bg-background rounded-[30px] p-8'>
             <h3 className='text-xl xl:text-2xl text-white'>SERVICES</h3>
             <div className='flex flex-row items-center justify-between pt-3'>
                 <div className='grid grid-rows-4 gap-2 text-sm'>
@@ -23,6 +21,15 @@ const HomeFooter = () => {
                 </div>
             </div>
         </div>
+        )
+    }
+
+const HomeFooter = ({position='start'}:{position?: 'start'|'end';}) => {
+  
+    return (
+    <Fragment>
+    <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 items-start justify-center my-10 px-3 md:px-0 mx-auto container gap-3 font-[objectivity]'>
+        {position === 'start' && <ServiceList />}
         <div className='rounded-[30px] p-8 justify-self-start md:justify-self-center'>
             <h3 className='text-xl xl:text-2xl text-background'>CONTACT INFO</h3>
             <p className='pt-3 text-sm'>
@@ -42,18 +49,18 @@ const HomeFooter = () => {
                 Contact Us
             </Link>
             <div className='flex flex-row items-center justify-start'>
-                <a href="https://www.facebook.com" target='_blank'>
+                <a href="https://www.facebook.com/profile.php?id=61581950100903" target='_blank'>
                     <Image src="/images/svg/facebook.svg" alt="facebook" width={24} height={24} className='object-contain size-6 mt-4 mr-4 cursor-pointer' />
                 </a>
-                <a href="https://www.instagram.com" target='_blank'>
+                <a href="https://www.instagram.com/thetidyturtle.in?utm_source=qr&igsh=MXFhcHdrOGFxcGNhNg%3D%3D" target='_blank'>
                     <Image src="/images/svg/instagram.svg" alt="instagram" width={24} height={24} className='object-contain size-6 mt-4 mr-4 cursor-pointer' />
                 </a>
                 <a href="https://www.linkedin.com" target='_blank'>
                     <Image src="/images/svg/linkedin.svg" alt="linkedin" width={24} height={24} className='object-contain size-6 mt-4 mr-4 cursor-pointer' />
                 </a>
             </div>
-            
         </div>
+        {position === 'end' && <ServiceList />}
     </div>
     <div className='font-[objectivity] text-center'>
         © 2025 The Tidy Turtle. All rights reserved.

@@ -27,6 +27,7 @@ export default function Navbar() {
     { label: "About", href: "/about" },
     { label: "Services", href: "/services" },
     { label: "Projects", href: "/projects" },
+    { label: "Contact Us", href: "/contact-us" },
   ]
 
   const pathName = usePathname();
@@ -62,9 +63,6 @@ export default function Navbar() {
 
           {/* CTA and Mobile Menu */}
           <div className="flex items-center gap-3">
-            <button className={`hidden bg-background text-md text-foreground xl:inline-block md:text-lg px-6 py-2 bg-primary text-primary-foreground rounded-full font-medium text-sm hover:opacity-90 transition-opacity ${isScrolled ? 'bg-background text-foreground' : 'bg-black text-white'}`}>
-              Contact Us
-            </button>
 
             {/* Mobile Menu Button */}
             <button
@@ -91,9 +89,6 @@ export default function Navbar() {
                 {item.label}
               </Link>
             ))}
-            <button className="w-full mt-4 px-6 py-2 bg-primary text-primary-foreground rounded-full font-medium text-sm hover:opacity-90 transition-opacity">
-              Contact Us
-            </button>
           </div>
         )}
       </div>
