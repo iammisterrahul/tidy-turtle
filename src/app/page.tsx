@@ -1,4 +1,4 @@
-import { Fragment } from "react/jsx-runtime";
+import { Fragment } from "react";
 import Banner from "./_utils/banner";
 import Services from "./_utils/services";
 import WhoWeAre from "./_utils/who-we-are";
@@ -11,7 +11,7 @@ export default function Home() {
   return (
     <Fragment>
       <section className="min-h-screen h-fit xl:h-screen pt-28 bg-background">
-          <Banner />
+          <Banner noReview={false} image="/images/images-4x/hero-1.webp"/>
       </section>
       <Services />
       <WhoWeAre />

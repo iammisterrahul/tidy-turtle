@@ -6,7 +6,7 @@ const WhatWeCanDo = () => {
   return (
     <div className="container m-auto my-10 flex flex-col gap-6 xl:gap-8">
       <div className="w-1/12 h-2 bg-black"></div>
-      <div className="flex flex-col xl:flex-row flex-wrap items-center justify-between gap-10 mx-3 md:mx-0 my-2 xl:gap-7 2xl:gap-10">
+      <div className="flex flex-col xl:flex-row flex-wrap items-center justify-between gap-10 md:mx-0 my-2 xl:gap-7 2xl:gap-10">
         <div className="flex flex-col gap-10">
           <h3 className="font-[gothic] font-normal text-background text-3xl xl:text-4xl">
             OUR SERVICES

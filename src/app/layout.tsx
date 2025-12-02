@@ -19,7 +19,7 @@ export default function RootLayout({
         <link rel="icon" href="/logo.png" />
       </head>
       <body
-        className={`antialiased font-times relative`}
+        className={`antialiased font-[times] relative`}
       >
         <div className="absolute">
         <Navbar />

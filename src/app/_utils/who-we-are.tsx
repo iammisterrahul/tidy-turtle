@@ -59,7 +59,7 @@ const WhoWeAre = () => {
           <div className="grid grid-cols-2">
             <div className="flex flex-col gap-2">
               {group1.map((item, index) => (
-                <div key={index} className="flex items-center gap-2">
+                <div key={index} className="flex items-center gap-2 text-xs md:text-sm">
                   <Image
                     src="/images/svg/check.svg"
                     alt="checkmark"
@@ -73,7 +73,7 @@ const WhoWeAre = () => {
             </div>
             <div className="flex flex-col gap-2">
               {group2.map((item, index) => (
-                <div key={index} className="flex items-center gap-2">
+                <div key={index} className="flex items-center gap-2 text-xs md:text-sm">
                   <Image
                     src="/images/svg/check.svg"
                     alt="checkmark"
