@@ -1,6 +1,9 @@
+'use client';
+
 import Image from 'next/image'
 import Link from 'next/link'
 import { Fragment } from 'react'
+import { motion } from 'framer-motion'
 
 const ServiceList = () => {
         return(
@@ -28,7 +31,12 @@ const HomeFooter = ({position='start'}:{position?: 'start'|'end';}) => {
   
     return (
     <Fragment>
-    <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 items-start justify-center my-10 px-3 md:px-0 mx-auto container gap-3 font-[objectivity]'>
+    <motion.div 
+        initial={{ opacity: 0, y: 50 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8, ease: "easeOut" }}
+        viewport={{ once: true, amount: 0.3 }}
+    className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 items-start justify-center my-10 px-3 md:px-0 mx-auto container gap-3 font-[objectivity]'>
         {position === 'start' && <ServiceList />}
         <div className='rounded-[30px] p-8 justify-self-start md:justify-self-center'>
             <h3 className='text-xl xl:text-2xl text-background'>CONTACT INFO</h3>
@@ -61,7 +69,7 @@ const HomeFooter = ({position='start'}:{position?: 'start'|'end';}) => {
             </div>
         </div>
         {position === 'end' && <ServiceList />}
-    </div>
+    </motion.div>
     <div className='font-[objectivity] text-center'>
         © 2025 The Tidy Turtle. All rights reserved.
     </div>
