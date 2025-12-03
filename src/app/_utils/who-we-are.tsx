@@ -1,8 +1,16 @@
+"use client";
+
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
-import React from "react";
+import React, { useRef } from "react";
+import { motion, useInView } from "framer-motion";
+import AnimatedNumber from "@/components/animated-number";
 
 const WhoWeAre = () => {
+  const ref = useRef(null);
+  const ref2 = useRef(null);
+  const inView = useInView(ref, { once: false });
+  const inView2 = useInView(ref2, { once: false });
   const group1 = [
     "Clean Homes, Happy Hearts",
     "Book manage & pay online",
@@ -17,8 +25,20 @@ const WhoWeAre = () => {
 
   return (
     <div className="container m-auto my-10 flex flex-col gap-6 xl:gap-8">
-      <div className="w-1/12 h-2 bg-black"></div>
-      <div className="flex flex-col gap-10 xl:grid xl:grid-cols-2 mx-3 md:mx-0 my-2 xl:gap-7 2xl:gap-10">
+      <motion.div
+        ref={ref}
+        initial={{ width: 0 }}
+        animate={inView ? { width: "10%" } : { width: 0 }}
+        transition={{ duration: 1, ease: "easeOut" }}
+        className="h-2 bg-black"
+      />
+      <motion.div
+        initial={{ opacity: 0, y: +50 }}
+        animate={inView2 ? { opacity: 1, y: 0 } : { opacity: 0, y: +50 }}
+        transition={{ duration: 0.6, ease: "easeOut" }}
+        ref={ref2}
+        className="flex flex-col gap-10 xl:grid xl:grid-cols-2 mx-3 md:mx-0 my-2 xl:gap-7 2xl:gap-10"
+      >
         <div className="flex flex-col gap-10">
           <h3 className="font-[gothic] font-normal text-background text-3xl xl:text-4xl">
             WHO WE ARE
@@ -59,7 +79,10 @@ const WhoWeAre = () => {
           <div className="grid grid-cols-2">
             <div className="flex flex-col gap-2">
               {group1.map((item, index) => (
-                <div key={index} className="flex items-center gap-2 text-xs md:text-sm">
+                <div
+                  key={index}
+                  className="flex items-center gap-2 text-xs md:text-sm"
+                >
                   <Image
                     src="/images/svg/check.svg"
                     alt="checkmark"
@@ -73,7 +96,10 @@ const WhoWeAre = () => {
             </div>
             <div className="flex flex-col gap-2">
               {group2.map((item, index) => (
-                <div key={index} className="flex items-center gap-2 text-xs md:text-sm">
+                <div
+                  key={index}
+                  className="flex items-center gap-2 text-xs md:text-sm"
+                >
                   <Image
                     src="/images/svg/check.svg"
                     alt="checkmark"
@@ -97,7 +123,7 @@ const WhoWeAre = () => {
           />
           <div className="absolute inset-0 bg-linear-to-t from-background via-background/10 to-transparent rounded-3xl"></div>
         </div>
-        <div className="flex flex-col xl:grid xl:grid-rows-2 gap-5 xl:gap-2">
+        <div className="flex flex-col-reverse xl:grid xl:grid-rows-2 gap-5 xl:gap-2">
           <Image
             src="/images/images-4x/hero-4.png"
             alt="who we are image"
@@ -131,27 +157,27 @@ const WhoWeAre = () => {
             </div>
           </div>
         </div>
+      </motion.div>
+      <div className="bg-black text-background rounded-[30px] mx-3 md:mx-0 py-10 px-10 font-[gothic]">
+        <div className="grid grid-cols-2 gap-5 xl:flex items-start justify-start xl:justify-between flex-wrap xl:gap-0">
+          <div className="border-l border-white pl-5 flex flex-col gap-5">
+            <h2 className="text-4xl xl:text-6xl"><AnimatedNumber duration={0.5} end={4} />+</h2>
+            <p>Years of Experience</p>
+          </div>
+          <div className="border-l border-white pl-5 flex flex-col gap-5">
+            <h2 className="text-4xl xl:text-6xl"><AnimatedNumber duration={0.5} end={4} />+</h2>
+            <p>homes cleaned last year</p>
+          </div>
+          <div className="border-l border-white pl-5 flex flex-col gap-5">
+            <h2 className="text-4xl xl:text-6xl"><AnimatedNumber duration={1} end={500} />+</h2>
+            <p>homes cleaned last year</p>
+          </div>
+          <div className="border-l border-white pl-5 flex flex-col gap-5">
+            <h2 className="text-4xl xl:text-6xl"><AnimatedNumber duration={0.5} end={95} />%</h2>
+            <p>of our client hire us again</p>
+          </div>
+        </div>
       </div>
-			<div className="bg-black text-background rounded-[30px] mx-3 md:mx-0 py-10 px-10 font-[gothic]">
-				<div className="grid grid-cols-2 gap-5 xl:flex items-start justify-start xl:justify-between flex-wrap xl:gap-0">
-					<div className="border-l border-white pl-5 flex flex-col gap-5">
-						<h2 className="text-4xl xl:text-6xl">4+</h2>
-						<p>Years of Experience</p>
-					</div>
-					<div className="border-l border-white pl-5 flex flex-col gap-5">
-						<h2 className="text-4xl xl:text-6xl">4+</h2>
-						<p>homes cleaned last year</p>
-					</div>
-					<div className="border-l border-white pl-5 flex flex-col gap-5">
-						<h2 className="text-4xl xl:text-6xl">500+</h2>
-						<p>homes cleaned last year</p>
-					</div>
-					<div className="border-l border-white pl-5 flex flex-col gap-5">
-						<h2 className="text-4xl xl:text-6xl">95%</h2>
-						<p>of our client hire us again</p>
-					</div>
-				</div>
-			</div>
     </div>
   );
 };
