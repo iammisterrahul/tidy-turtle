@@ -11,7 +11,7 @@ const OurGoal = () => {
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.8, ease: "easeOut" }}
       viewport={{ once: false, amount: 0.3 }}
-      className="grid grid-cols-1 xl:grid-cols-2 my-20 px-3 mx-auto container gap-5 font-[objectivity]"
+      className="grid grid-cols-1 xl:grid-cols-2 my-20 px-3 mx-auto container gap-5 font-objectivity"
     >
       <div className="flex flex-col gap-5">
         <div className="flex flex-row items-center justify-between">

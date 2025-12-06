@@ -10,15 +10,17 @@ import HomeFooter from "./_utils/home-footer";
 export default function Home() {
   return (
     <Fragment>
-      <section className="min-h-screen h-fit xl:h-screen pt-28 bg-background">
-          <Banner noReview={false} image="/images/images-4x/hero-1.webp"/>
+      <section className="h-fit xl:h-screen pt-28 lg:px-4 bg-background">
+          <Banner noReview={false} />
       </section>
+      <section className="lg:px-4">
       <Services />
       <WhoWeAre />
       <WhatWeCanDo />
       <HomeForm />
       <OurGoal />
       <HomeFooter />
+      </section>
     </Fragment>
   );
 }
