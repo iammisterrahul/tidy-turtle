@@ -5,10 +5,12 @@ import ContactInformation from './_utils/contact-information';
 const page = () => {
   return (
     <Fragment>
-    <section className="min-h-screen h-fit xl:h-screen pt-28 bg-background">
+    <section className="h-fit xl:h-screen pt-28 lg:px-4 bg-background">
         <Banner noReview image="/images/images-4x/hero-5.webp"/>
     </section>
+    <div className="lg:px-4">
     <ContactInformation />
+    </div>
     </Fragment>
   )
 }

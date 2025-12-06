@@ -34,7 +34,7 @@ export default function Navbar() {
 
 
   return (
-    <nav className={`fixed whitespace-nowrap top-0 left-0 right-0 z-50 font-[objectivity]`}>
+    <nav className={`fixed whitespace-nowrap top-0 left-0 right-0 z-50 font-objectivity`}>
       <div
         className={`transition-all duration-300 ${
           isScrolled ? "bg-black text-white" : "rounded-2xl xl:rounded-full bg-background/80 backdrop-blur-md shadow-lg scale-95 transition-all  border border-border/40 container w-full mx-auto my-4"
@@ -83,7 +83,7 @@ export default function Navbar() {
               <Link
                 key={item.label}
                 href={item.href}
-                className="block px-4 py-2 rounded-lg text-white hover:bg-secondary/50 transition-colors"
+                className={`block px-4 py-2 rounded-lg hover:bg-secondary/50 transition-colors ${isScrolled ? 'hover:bg-background': 'hover:bg-black hover:text-white'} ${pathName === item.href ? `bg-secondary/70 text-foreground bg-background ${isScrolled ? "text-foreground" : "text-white bg-black"}` : null}`}
                 onClick={() => setIsOpen(false)}
               >
                 {item.label}

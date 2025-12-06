@@ -23,8 +23,8 @@ const HomeForm = () => {
             height={800}
             className="object-contain w-full h-full"
           />
-          <div className="bg-black text-white font-[objectivity] p-6 xl:h-full rounded-[20px] w-full">
-            <p className="font-[objectivity] text-2xl">
+          <div className="bg-black text-white font-objectivity p-6 xl:h-full rounded-[20px] w-full">
+            <p className="font-objectivity text-2xl">
               100% Satisfaction Guarantee
             </p>
             <div className="flex flex-row items-center justify-between mt-10">

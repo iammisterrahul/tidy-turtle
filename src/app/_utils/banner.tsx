@@ -5,38 +5,48 @@ import Carousel from '@/components/ui/carousel'
 import Image from 'next/image'
 import React from 'react'
 import { motion, useInView } from 'framer-motion'
+import Link from 'next/link'
 
-const Banner = ({image, noReview=false} : {image: string; noReview: boolean}) => {
+const Banner = ({image, noReview=false} : {image?: string; noReview: boolean}) => {
     const ref = React.useRef(null);
     const inView = useInView(ref, { once: true });
   return (
     <div className='flex flex-col-reverse xl:flex-row h-full items-center justify-between container m-auto relative'>
         <motion.div 
-            className='my-4 flex flex-col gap-6 mx-2 md:mx-0 xl:gap-6 py-20 xl:py-0'
+            className='my-4 flex flex-col gap-6 mx-2 md:mx-0 py-20 xl:py-0'
             initial={{ opacity: 0, x: -40 }}
             animate={inView ? { opacity: 1, x: 0 } : { opacity: 0, x: -40 }}
             ref={ref}
             transition={{ duration: 0.8, ease: 'easeOut' }}
         >
-            <h3 className='font-[objectivity] font-bold text-3xl xl:text-4xl'>Reliable <span className='italic font-[times]'>Cleaning</span> Service</h3>
-            <h2 className='font-[gothic] font-normal text-4xl xl:text-5xl leading-tight'>Let us take <br/>care of the <br/><span className='text-4xl xl:text-5xl font-bold text-background [-webkit-text-stroke-width:0.5px] [-webkit-text-stroke-color:black]'>mess.</span></h2>
-            <Button variant='default' className='rounded-full group bg-white text-foreground font-light text-2xl w-fit px-5 flex items-center gap-3 hover:bg-foreground hover:text-background transition-colors h-auto'>
+            <div className='flex flex-col gap-6 -mt-50 md:mt-0 z-20'>
+            <h3 className='font-objectivity font-bold text-2xl xl:text-4xl'>Reliable <span className='italic font-[times]'>Cleaning</span> Service</h3>
+            <h2 className='font-gothic font-normal text-3xl xl:text-5xl leading-tight'>Let us take <br/>care of the <br/><span className='text-4xl xl:text-5xl font-bold text-background [-webkit-text-stroke-width:1px] [-webkit-text-stroke-color:black]'>mess.</span></h2>
+            <Link href='/contact-us#form'>
+            <Button variant='default' className='rounded-full font-objectivity group bg-white text-foreground font-light text-md w-fit px-5 flex items-center gap-3 hover:bg-foreground hover:text-background transition-colors h-auto'>
                 Get free quote
                 <Image src='/images/svg/arrow.svg' alt='arrow right' width={20} height={20} className='object-contain size-10 group-hover:translate-x-1 transition-transform' />
             </Button>
+            </Link>
+            </div>
         </motion.div>
-        <div className='flex h-full relative xl:ml-30'>
-            <Image src={image} className='flex self-end w-full h-full object-contain' alt="Hero Image" width={500} height={300} />
-            {/* <Carousel images={[{src: '/images/images-4x/hero-1.webp'}, {src: '/images/images-4x/hero-2.webp'}]} showControls={false} /> */}
+        <div className='flex h-full relative xl:ml-30 z-10'>
+            {
+                image 
+                ?
+                <Image src={image} className='flex self-end w-full h-full object-contain' alt="Hero Image" width={500} height={300} />
+                :
+                <Carousel images={[{src: '/images/images-4x/hero-1.webp'}, {src: '/images/images-4x/hero-6.webp'}]} interval={5000} showControls={false} />
+            }
             <div className='absolute inset-0 bg-linear-to-t from-background via-background/20 to-transparent'></div>
         </div>
         { noReview ? null :
-            <div className='absolute bottom-0 w-full flex items-center justify-center'>
+            <div className='absolute bottom-0 w-full flex items-center justify-center z-30'>
             <div className='w-fit flex items-center justify-center gap-2 bg-white px-4 pt-1 rounded-tr-3xl rounded-tl-3xl'>
                 <Image src='/images/svg/google.svg' alt='google review' width={50} height={50} className='object-contain size-10' />
                 <div className='flex flex-col'>
-                    <span className='font-bold text-xl text-foreground'>4.8</span>
-                    <span className='text-sm text-foreground/70 pb-1'>80 google reviews</span>
+                    <span className='font-bold text-objectivity text-xl text-foreground'>4.8</span>
+                    <span className='text-xs text-gothic text-foreground/70 pb-1'>80 google reviews</span>
                 </div>
             </div>
         </div>

@@ -42,10 +42,10 @@ const Services = () => {
               className="object-contain size-10 mb-2"
             />
           </div>
-          <h2 className="font-[objectivity] font-normal text-lg md:text-2xl ml-4">
+          <h2 className="font-objectivity font-normal text-lg md:text-2xl ml-4">
             {service.title}
           </h2>
-          <p className="font-[objectivity] text-xs text-foreground/80">
+          <p className="font-objectivity text-xs text-foreground/80">
             {service.description}
           </p>
           <div className="flex justify-end">

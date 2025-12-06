@@ -5,10 +5,10 @@ import {Fragment} from "react";
 const ContactInformation = () => {
   return (
     <Fragment>
-    <div className="flex flex-col-reverse xl:flex-row h-full items-center justify-between container m-auto my-20 relative">
+    <div className="flex flex-col-reverse xl:flex-row h-full items-center justify-between container m-auto lg:my-20 relative">
       <div className="flex flex-col xl:grid xl:grid-cols-2 gap-5 items-center justify-center xl:gap-3 w-full">
         <FormContainer />
-        <div className="flex flex-col items-start justify-center gap-12 h-full p-10 font-[objectivity]">
+        <div className="flex flex-col items-start justify-center gap-12 h-full p-10 font-objectivity">
           <h3 className="text-4xl">Contact Information</h3>
           <div className="flex flex-col gap-5">
             <h2 className="text-2xl text-background">Our Address</h2>
@@ -58,7 +58,7 @@ const ContactInformation = () => {
         </div>
       </div>
     </div>
-    <div className='font-[objectivity] text-center'>
+    <div className='font-objectivity text-center'>
         © 2025 The Tidy Turtle. All rights reserved.
     </div>
     </Fragment>
