@@ -20,7 +20,7 @@ const Banner = ({image, noReview=false} : {image?: string; noReview: boolean}) =
             transition={{ duration: 0.8, ease: 'easeOut' }}
         >
             <div className='flex flex-col gap-6 -mt-50 md:mt-0 z-20'>
-            <h3 className='font-objectivity font-bold text-2xl xl:text-4xl'>Reliable <span className='italic font-[times]'>Cleaning</span> Service</h3>
+            <h3 className='font-objectivity font-bold whitespace-nowrap text-2xl xl:text-4xl'>Reliable <span className='italic font-[times]'>Cleaning</span> Service</h3>
             <h2 className='font-gothic font-normal text-3xl xl:text-5xl leading-tight'>Let us take <br/>care of the <br/><span className='text-4xl xl:text-5xl font-bold text-background [-webkit-text-stroke-width:1px] [-webkit-text-stroke-color:black]'>mess.</span></h2>
             <Link href='/contact-us#form'>
             <Button variant='default' className='rounded-full font-objectivity group bg-white text-foreground font-light text-md w-fit px-5 flex items-center gap-3 hover:bg-foreground hover:text-background transition-colors h-auto'>

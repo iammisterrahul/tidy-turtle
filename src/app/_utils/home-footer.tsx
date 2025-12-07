@@ -94,7 +94,7 @@ const HomeFooter = ({ position = "start" }: { position?: "start" | "end" }) => {
                 className="object-contain size-6 mt-4 mr-4 cursor-pointer"
               />
             </a>
-            <a href="https://www.linkedin.com" target="_blank">
+            <a href="https://www.linkedin.com/in/the-tidy-turtle-the-tidy-turtle-7385aa392/" target="_blank">
               <Image
                 src="/images/svg/linkedin.svg"
                 alt="linkedin"
