@@ -65,7 +65,7 @@ const WhatWeCanDo = () => {
               width={200}
               className="object-contain w-full"
             />
-            <h3 className="font-objectivity text-2xl">
+            <h3 className="font-objectivity text-xl lg:text-2xl">
               House <span className="inline xl:block">Cleaning</span>
             </h3>
             <Button
@@ -99,7 +99,7 @@ const WhatWeCanDo = () => {
               width={200}
               className="object-contain w-full"
             />
-            <h3 className="font-objectivity text-2xl">
+            <h3 className="font-objectivity text-xl lg:text-2xl">
               Office <span className="inline xl:block">Cleaning</span>
             </h3>
             <Button
@@ -133,7 +133,7 @@ const WhatWeCanDo = () => {
               width={200}
               className="object-contain w-full"
             />
-            <h3 className="font-objectivity text-2xl">
+            <h3 className="font-objectivity text-xl lg:text-2xl">
               Deep <span className="inline xl:block">Cleaning</span>
             </h3>
             <Button
@@ -167,7 +167,7 @@ const WhatWeCanDo = () => {
               width={200}
               className="object-contain w-full"
             />
-            <h3 className="font-objectivity text-2xl">
+            <h3 className="font-objectivity text-xl lg:text-2xl">
               Move In/Out <span className="inline xl:block">Cleaning</span>
             </h3>
             <Button

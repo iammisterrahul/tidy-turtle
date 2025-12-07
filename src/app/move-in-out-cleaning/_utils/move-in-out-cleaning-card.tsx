@@ -44,7 +44,7 @@ const MoveInOutCleaningCard = () => {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: "easeOut" }}
           viewport={{ once: false, amount: 0.3 }}
-          className="flex flex-col w-full xl:w-3/12 items-start bg-linear-to-r from-background via-background/80 to-transparent rounded-[20px] p-6 xl:p-5 gap-6 xl:gap-10 mx-3 md:mx-0 shadow-2xl hover:scale-[1.02] transition-all duration-300 self-end-safe">
+          className="flex flex-col w-full xl:w-3/12 items-start bg-linear-to-r from-background via-background/80 to-transparent rounded-[20px] p-6 xl:p-5 gap-6 xl:gap-10 md:mx-0 shadow-2xl hover:scale-[1.02] transition-all duration-300 self-end-safe">
           <Image
             src="/images/images-4x/card-4.webp"
             alt="card-3"
@@ -52,7 +52,7 @@ const MoveInOutCleaningCard = () => {
             width={200}
             className="object-contain w-full"
           />
-          <h3 className="font-objectivity text-2xl">
+          <h3 className="font-objectivity text-xl lg:text-2xl">
             Move In/Out <span className="inline xl:block">Cleaning</span>
           </h3>
         </motion.div>

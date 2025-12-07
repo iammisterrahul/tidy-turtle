@@ -133,10 +133,12 @@ const FormContainer = () => {
             name="service"
             className="rounded-xl bg-white w-full h-10 mt-2 mb-4 p-2"
           >
-            <option value="Deep Cleaning">Deep Cleaning</option>
             <option value="House Cleaning">House Cleaning</option>
-            <option value="Office Cleaning">Office Cleaning</option>
+            <option value="Deep Cleaning">Deep Cleaning</option>
+            <option value="Office & Commercial Cleaning">Office & Commercial Cleaning</option>
+            <option value="Carpet Cleaning">Carpet Cleaning</option>
             <option value="Move In/Out Cleaning">Move In/Out Cleaning</option>
+            <option value="Post Construction Cleaning">Post Construction Cleaning</option>
           </select>
           {/* <input type="text" id='service' className='rounded-xl bg-white w-full h-10 mt-2 mb-4 p-2' /> */}
         </div>
