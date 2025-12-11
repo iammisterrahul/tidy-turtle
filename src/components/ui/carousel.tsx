@@ -168,8 +168,8 @@ export default function Carousel({
                             src={img.src}
                             alt={img.alt ?? `Slide ${i + 1}`}
                             sizes="100vw"
-                            width={800}
-                            height={500}
+                            width={1920}
+                            height={1080}
                             className="object-cover w-full h-full" // Change to object-cover to maintain aspect ratio
                             draggable={false}
                         />

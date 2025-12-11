@@ -3,7 +3,6 @@
 import Image from 'next/image'
 import React from 'react'
 import {motion} from 'framer-motion'
-import { Button } from '@/components/ui/button'
 import ServiceDescription from '@/components/service-description';
 
 const DeepCleaningCard = () => {
@@ -35,12 +34,13 @@ const DeepCleaningCard = () => {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: "easeOut" }}
           viewport={{ once: false, amount: 0.3 }}
-          className="flex flex-col w-full xl:w-3/12 items-start bg-linear-to-l from-background via-background/80 to-transparent rounded-[20px] p-6 xl:p-5 gap-6 xl:gap-10 md:mx-0 shadow-2xl hover:scale-[1.02] transition-all duration-300">
+          className="flex flex-col w-full xl:w-3/12 items-start bg-linear-to-l from-background via-background/80 to-transparent rounded-[30px] p-6 xl:p-5 gap-6 xl:gap-10 md:mx-0 shadow-2xl hover:scale-[1.02] transition-all duration-300">
           <Image
             src="/images/images-4x/card-3.webp"
             alt="card-3"
-            height={200}
-            width={200}
+            width={1920}
+            height={1080}
+            quality={100}
             className="object-contain w-full"
           />
           <h3 className="font-objectivity text-xl lg:text-2xl">

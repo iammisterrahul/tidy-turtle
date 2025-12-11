@@ -31,8 +31,8 @@ const ContactInformation = () => {
               <Image
                 src="/images/svg/facebook.svg"
                 alt="facebook"
-                width={24}
-                height={24}
+                width={1920}
+                height={1080}
                 className="object-contain size-8 mt-4 mr-4 cursor-pointer"
               />
             </a>
@@ -40,8 +40,9 @@ const ContactInformation = () => {
               <Image
                 src="/images/svg/instagram.svg"
                 alt="instagram"
-                width={24}
-                height={24}
+                width={1920}
+                height={1080}
+                quality={100}
                 className="object-contain size-8 mt-4 mr-4 cursor-pointer"
               />
             </a>
@@ -49,8 +50,9 @@ const ContactInformation = () => {
               <Image
                 src="/images/svg/linkedin.svg"
                 alt="linkedin"
-                width={24}
-                height={24}
+                width={1920}
+                height={1080}
+                quality={100}
                 className="object-contain size-8 mt-4 mr-4 cursor-pointer"
               />
             </a>

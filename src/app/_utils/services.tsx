@@ -37,8 +37,9 @@ const Services = () => {
             <Image
               src="/images/svg/star.svg"
               alt="checkmark"
-              width={30}
-              height={30}
+              width={1920}
+              height={1080}
+              quality={100}
               className="object-contain size-10 mb-2"
             />
           </div>
@@ -52,8 +53,9 @@ const Services = () => {
             <Image
               src="/images/svg/arrow.svg"
               alt="arrow"
-              width={30}
-              height={30}
+              width={1920}
+              height={1080}
+              quality={100}
               className="object-contain size-10 group-hover:translate-x-1 transition-transform duration-300"
             />
           </div>

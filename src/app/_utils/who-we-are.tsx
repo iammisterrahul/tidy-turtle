@@ -45,8 +45,8 @@ const WhoWeAre = () => {
               <Image
                 src="/images/svg/arrow.svg"
                 alt="arrow right"
-                width={20}
-                height={20}
+                width={1920}
+                height={1080}
                 className="object-contain size-10 group-hover:translate-x-1 transition-transform"
               />
             </Button>
@@ -57,8 +57,8 @@ const WhoWeAre = () => {
           <Image
             src="/images/images-4x/hero-3.webp"
             alt="who we are image"
-            width={500}
-            height={300}
+            width={1920}
+            height={1080}
             className="object-cover h-fit w-full"
           />
           <div className="absolute inset-0 bg-linear-to-t from-background via-background/10 to-transparent rounded-3xl"></div>
@@ -67,11 +67,11 @@ const WhoWeAre = () => {
           <Image
             src="/images/images-4x/hero-4.png"
             alt="who we are image"
-            width={500}
-            height={300}
+            width={1920}
+            height={1080}
             className="w-full h-[300px] 2xl:h-[350px] object-cover object-bottom rounded-3xl"
           />
-          <div className="bg-black rounded-[20px] p-6 flex flex-col gap-5 xl:justify-between">
+          <div className="bg-black rounded-[30px] p-6 flex flex-col gap-5 xl:justify-between">
             <div className="flex flex-row justify-between items-center">
               <h1 className="text-white font-gothic font-light text-2xl">
                 Verified Review
@@ -79,8 +79,9 @@ const WhoWeAre = () => {
               <Image
                 src="/images/svg/verified.svg"
                 alt="star"
-                width={100}
-                height={20}
+                width={1920}
+                height={1080}
+                quality={100}
                 className="object-contain size-10 m-2"
               />
             </div>

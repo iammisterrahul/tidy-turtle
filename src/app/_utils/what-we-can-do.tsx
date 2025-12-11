@@ -42,8 +42,9 @@ const WhatWeCanDo = () => {
           <Image
             src="/images/images-4x/people.webp"
             alt="people"
-            width={600}
-            height={400}
+            width={1920}
+            height={1080}
+            quality={100}
             className="object-contain w-fit h-fit"
           />
         </div>
@@ -56,13 +57,14 @@ const WhatWeCanDo = () => {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: "easeOut" }}
             viewport={{ once: false, amount: 0.3 }}
-            className="flex flex-col items-start bg-linear-to-r from-background via-background/30 to-transparent rounded-[20px] p-4 xl:p-5 gap-6 xl:gap-10 mx-3 md:mx-0 shadow-2xl hover:scale-[1.02] transition-all duration-300 group"
+            className="flex flex-col items-start bg-linear-to-r from-background via-background/30 to-transparent rounded-[30px] p-4 xl:p-5 gap-6 xl:gap-10 mx-3 md:mx-0 shadow-2xl hover:scale-[1.02] transition-all duration-300 group"
           >
             <Image
               src="/images/images-4x/card-1.webp"
               alt="card-1"
-              height={200}
-              width={200}
+              height={1080}
+              width={1920}
+              quality={100}
               className="object-contain w-full"
             />
             <h3 className="font-objectivity text-xl lg:text-2xl">
@@ -76,8 +78,9 @@ const WhatWeCanDo = () => {
               <Image
                 src="/images/svg/arrow.svg"
                 alt="arrow right"
-                width={20}
-                height={20}
+                width={1920}
+                height={1080}
+                quality={100}
                 className="object-contain size-8 group-hover:translate-x-1 transition-transform"
               />
             </Button>
@@ -90,13 +93,14 @@ const WhatWeCanDo = () => {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: "easeOut" }}
             viewport={{ once: false, amount: 0.3 }}
-            className="flex flex-col items-start bg-linear-to-r from-background via-background/80 to-transparent rounded-[20px] p-4 xl:p-5 gap-6 xl:gap-10 mx-3 md:mx-0 shadow-2xl hover:scale-[1.02] transition-all duration-300 group"
+            className="flex flex-col items-start bg-linear-to-r from-background via-background/80 to-transparent rounded-[30px] p-4 xl:p-5 gap-6 xl:gap-10 mx-3 md:mx-0 shadow-2xl hover:scale-[1.02] transition-all duration-300 group"
           >
             <Image
               src="/images/images-4x/card-2.webp"
               alt="card-2"
-              height={200}
-              width={200}
+              height={1080}
+              width={1920}
+              quality={100}
               className="object-contain w-full"
             />
             <h3 className="font-objectivity text-xl lg:text-2xl">
@@ -110,8 +114,9 @@ const WhatWeCanDo = () => {
               <Image
                 src="/images/svg/arrow.svg"
                 alt="arrow right"
-                width={20}
-                height={20}
+                width={1920}
+                height={1080}
+                quality={100}
                 className="object-contain size-8 group-hover:translate-x-1 transition-transform"
               />
             </Button>
@@ -124,13 +129,14 @@ const WhatWeCanDo = () => {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: "easeOut" }}
             viewport={{ once: false, amount: 0.3 }}
-            className="flex flex-col items-start bg-linear-to-l from-background via-background/80 to-transparent rounded-[20px] p-4 xl:p-5 gap-6 xl:gap-10 mx-3 md:mx-0 shadow-2xl hover:scale-[1.02] transition-all duration-300 group"
+            className="flex flex-col items-start bg-linear-to-l from-background via-background/80 to-transparent rounded-[30px] p-4 xl:p-5 gap-6 xl:gap-10 mx-3 md:mx-0 shadow-2xl hover:scale-[1.02] transition-all duration-300 group"
           >
             <Image
               src="/images/images-4x/card-3.webp"
               alt="card-3"
-              height={200}
-              width={200}
+              height={1080}
+              width={1920}
+              quality={100}
               className="object-contain w-full"
             />
             <h3 className="font-objectivity text-xl lg:text-2xl">
@@ -144,8 +150,9 @@ const WhatWeCanDo = () => {
               <Image
                 src="/images/svg/arrow.svg"
                 alt="arrow right"
-                width={20}
-                height={20}
+                width={1920}
+                height={1080}
+                quality={100}
                 className="object-contain size-8 group-hover:translate-x-1 transition-transform"
               />
             </Button>
@@ -158,13 +165,14 @@ const WhatWeCanDo = () => {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: "easeOut" }}
             viewport={{ once: false, amount: 0.3 }}
-            className="flex flex-col items-start bg-linear-to-l from-background via-background/30 to-transparent rounded-[20px] p-4 xl:p-5 gap-6 xl:gap-10 mx-3 md:mx-0 shadow-2xl hover:scale-[1.02] transition-all duration-300 group"
+            className="flex flex-col items-start bg-linear-to-l from-background via-background/30 to-transparent rounded-[30px] p-4 xl:p-5 gap-6 xl:gap-10 mx-3 md:mx-0 shadow-2xl hover:scale-[1.02] transition-all duration-300 group"
           >
             <Image
               src="/images/images-4x/card-4.webp"
               alt="card-4"
-              height={200}
-              width={200}
+              height={1080}
+              width={1920}
+              quality={100}
               className="object-contain w-full"
             />
             <h3 className="font-objectivity text-xl lg:text-2xl">
@@ -178,8 +186,9 @@ const WhatWeCanDo = () => {
               <Image
                 src="/images/svg/arrow.svg"
                 alt="arrow right"
-                width={20}
-                height={20}
+                width={1920}
+                height={1080}
+                quality={100}
                 className="object-contain size-8 group-hover:translate-x-1 transition-transform"
               />
             </Button>

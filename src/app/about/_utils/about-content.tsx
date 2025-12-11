@@ -27,8 +27,9 @@ const AboutContent = ({ from = "home" }: { from: "home" | "about" }) => {
         <Image
           src="/images/images-4x/card-6.webp"
           alt="about us image"
-          width={700}
-          height={500}
+          width={1920}
+          height={1080}
+          quality={100}
           className="object-contain max-h-[700px] w-full xl:rounded-l-[30px]"
         />
       </div>
