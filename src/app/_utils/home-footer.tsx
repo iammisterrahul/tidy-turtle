@@ -10,17 +10,17 @@ const ServiceList = () => {
     <div className="bg-background rounded-[30px] p-8">
       <h3 className="text-xl xl:text-2xl text-white">SERVICES</h3>
       <div className="flex flex-row items-center justify-between pt-3">
-        <div className="grid grid-rows-4 gap-2 text-sm">
-          <span>House Cleaning</span>
-          <span>Office Cleaning</span>
-          <span>Apartment Cleaning</span>
-          <span>Dusting & Mopping</span>
+        <div className="grid grid-rows-4 gap-2 text-xs lg:text-sm">
+          <span className="whitespace-nowrap">House Cleaning</span>
+          <span className="whitespace-nowrap">Office Cleaning</span>
+          <span className="whitespace-nowrap">Apartment Cleaning</span>
+          <span className="whitespace-nowrap">Dusting & Mopping</span>
         </div>
-        <div className="grid grid-rows-4 gap-2 text-sm">
-          <span>Deep Cleaning</span>
-          <span>Move in/out Cleaning</span>
-          <span>Post Construction Cleaning</span>
-          <span>Floor Cleaning</span>
+        <div className="grid grid-rows-4 gap-2 text-xs lg:text-sm">
+          <span className="whitespace-nowrap">Deep Cleaning</span>
+          <span className="whitespace-nowrap">Move in/out Cleaning</span>
+          <span className="whitespace-nowrap">Post Construction Cleaning</span>
+          <span className="whitespace-nowrap">Floor Cleaning</span>
         </div>
       </div>
     </div>
@@ -28,9 +28,9 @@ const ServiceList = () => {
 };
 
 const HomeFooter = ({ position = "start" }: { position?: "start" | "end" }) => {
-    const ref = useRef(null);
+  const ref = useRef(null);
   const inView = useInView(ref, { once: false });
-  
+
   return (
     <Fragment>
       <motion.div
@@ -63,7 +63,7 @@ const HomeFooter = ({ position = "start" }: { position?: "start" | "end" }) => {
         </div>
         <div className="rounded-[30px] p-8 justify-self-start md:justify-self-center lg:justify-self-end">
           <h3 className="text-xl xl:text-2xl text-background">COMPANY INFO</h3>
-          <Link href="/about-us" className="block pt-3 text-sm">
+          <Link href="/about" className="block pt-3 text-sm">
             About Us
           </Link>
           <Link href="/contact-us" className="block pt-3 text-sm">
@@ -77,8 +77,9 @@ const HomeFooter = ({ position = "start" }: { position?: "start" | "end" }) => {
               <Image
                 src="/images/svg/facebook.svg"
                 alt="facebook"
-                width={24}
-                height={24}
+                width={1920}
+                height={1080}
+                quality={100}
                 className="object-contain size-6 mt-4 mr-4 cursor-pointer"
               />
             </a>
@@ -89,17 +90,22 @@ const HomeFooter = ({ position = "start" }: { position?: "start" | "end" }) => {
               <Image
                 src="/images/svg/instagram.svg"
                 alt="instagram"
-                width={24}
-                height={24}
+                width={1920}
+                height={1080}
+                quality={100}
                 className="object-contain size-6 mt-4 mr-4 cursor-pointer"
               />
             </a>
-            <a href="https://www.linkedin.com/in/the-tidy-turtle-the-tidy-turtle-7385aa392/" target="_blank">
+            <a
+              href="https://www.linkedin.com/in/the-tidy-turtle-the-tidy-turtle-7385aa392/"
+              target="_blank"
+            >
               <Image
                 src="/images/svg/linkedin.svg"
                 alt="linkedin"
-                width={24}
-                height={24}
+                width={1920}
+                height={1080}
+                quality={100}
                 className="object-contain size-6 mt-4 mr-4 cursor-pointer"
               />
             </a>

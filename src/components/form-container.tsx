@@ -78,7 +78,7 @@ const FormContainer = () => {
   return (
     <div
       id="form"
-      className="bg-background h-full md:rounded-[20px] pb-10 xl:pb-0 xl:h-[650px] px-3 w-full xl:px-10 xl:py-10"
+      className="bg-background h-full md:rounded-[30px] pb-10 xl:pb-0 xl:h-[650px] px-3 w-full xl:px-10 xl:py-10"
     >
       <p className="font-objectivity text-xs pt-10">GET YOUR FREE ESTIMATE</p>
       <h3 className="text-4xl pt-4">Get a Quote</h3>

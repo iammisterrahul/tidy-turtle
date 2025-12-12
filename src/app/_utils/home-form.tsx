@@ -19,11 +19,12 @@ const HomeForm = () => {
           <Image
             src="/images/images-4x/card-5.webp"
             alt="card 5"
-            width={600}
-            height={800}
+            width={1920}
+            height={1080}
+            quality={100}
             className="object-contain w-full h-full"
           />
-          <div className="bg-black text-white font-objectivity p-6 xl:h-full rounded-[20px] w-full">
+          <div className="bg-black text-white font-objectivity p-6 xl:h-full rounded-[30px] w-full">
             <p className="font-objectivity text-2xl">
               100% Satisfaction Guarantee
             </p>
@@ -37,6 +38,7 @@ const HomeForm = () => {
                 alt="guarantee seal"
                 width={100}
                 height={100}
+                quality={100}
                 className="object-contain size-10 mr-4"
               />
             </div>

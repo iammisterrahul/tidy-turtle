@@ -43,7 +43,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between px-6 py-3 md:px-8 md:py-4">
           {/* Logo */}
           <Link href="/" className={`font-bold text-md md:text-xl hover:text-primary transition-colors flex items-center gap-2 justify-center ${isScrolled ? "text-white" : "text-foreground"}`}>
-            <Image src="/images/logo.png" alt="Logo" className="w-10 h-10" width={120} height={40} />
+            <Image src="/images/logo.png" alt="Logo" className="w-10 h-10" width={1920} height={1080} />
             {'The Tidy Turtle'}
           </Link>
 

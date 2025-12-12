@@ -3,7 +3,7 @@ import React from 'react'
 
 const NotFound = () => {
   return (
-    <section className="h-fit xl:h-screen pt-28 bg-background">
+    <section className="h-screen pt-28 bg-background">
         <div className="flex flex-col items-center justify-center h-full text-center px-4">
             <h1 className="text-6xl font-objectivity font-light mb-4">404</h1>
             <p className="text-xl font-objectivity mb-8">Oops! The page you&apos;re looking for doesn&apos;t exist.</p>
