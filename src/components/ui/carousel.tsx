@@ -160,7 +160,7 @@ export default function Carousel({
                             flex: "0 0 100%",
                             position: "relative",
                             userSelect: "none",
-                            height: "100%", // Ensure it covers the height
+                            height: "100%",
                         }}
                         aria-hidden={i !== index}
                     >
@@ -170,7 +170,7 @@ export default function Carousel({
                             sizes="100vw"
                             width={1920}
                             height={1080}
-                            className="object-cover w-full h-full" // Change to object-cover to maintain aspect ratio
+                            className="object-cover w-full h-full"
                             draggable={false}
                         />
                     </div>

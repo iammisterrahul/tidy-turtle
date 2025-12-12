@@ -18,43 +18,51 @@ const Banner = ({
   const inView = useInView(ref, { once: true });
   return (
     <div className="flex flex-col-reverse xl:flex-row h-full items-center justify-between container m-auto relative">
-      <motion.div
-        className="my-4 flex flex-col gap-6 mx-2 md:mx-0 py-20 xl:py-0"
-        initial={{ opacity: 0, x: -40 }}
-        animate={inView ? { opacity: 1, x: 0 } : { opacity: 0, x: -40 }}
-        ref={ref}
-        transition={{ duration: 0.8, ease: "easeOut" }}
-      >
+      <div className="my-4 flex flex-col gap-6 mx-2 md:mx-0 py-20 xl:py-0">
         <div className="flex flex-col gap-6 -mt-50 md:mt-0 z-20">
-          <h3 className="font-objectivity font-bold whitespace-nowrap text-2xl xl:text-4xl">
+          <motion.h3
+            initial={{ opacity: 0, x: -40 }}
+            animate={inView ? { opacity: 1, x: 0 } : { opacity: 0, x: -40 }}
+            ref={ref}
+            transition={{ duration: 0.8, ease: "easeOut" }}
+            className="font-objectivity lg:absolute lg:top-0 font-bold whitespace-nowrap text-2xl xl:text-4xl"
+          >
             Reliable <span className="italic font-[times]">Cleaning</span>{" "}
             Service
-          </h3>
-          <h2 className="font-gothic font-normal text-3xl xl:text-5xl leading-tight">
-            Let us take <br />
-            care of the <br />
-            <span className="text-4xl xl:text-5xl font-bold text-background [-webkit-text-stroke-width:1px] [-webkit-text-stroke-color:black]">
-              mess.
-            </span>
-          </h2>
-          <Link href="/contact-us#form">
-            <Button
-              variant="default"
-              className="rounded-full font-objectivity group bg-white text-foreground font-light text-md w-fit px-5 flex items-center gap-3 hover:bg-foreground hover:text-background transition-colors h-auto"
-            >
-              Get free quote
-              <Image
-                src="/images/svg/arrow.svg"
-                alt="arrow right"
-                width={1920}
-                height={1080}
-                quality={100}
-                className="object-contain size-10 group-hover:translate-x-1 transition-transform"
-              />
-            </Button>
-          </Link>
+          </motion.h3>
+          <motion.div
+            className="flex flex-col gap-6"
+            initial={{ opacity: 0, x: -40 }}
+            animate={inView ? { opacity: 1, x: 0 } : { opacity: 0, x: -40 }}
+            ref={ref}
+            transition={{ duration: 0.8, ease: "easeOut" }}
+          >
+            <h2 className="font-gothic font-normal text-3xl xl:text-5xl leading-8 lg:leading-14">
+              Let us take <br />
+              care of the <br />
+              <span className="text-4xl xl:text-5xl font-bold text-background [-webkit-text-stroke-width:0.5px] [-webkit-text-stroke-color:black]">
+                mess.
+              </span>
+            </h2>
+            <Link href="/contact-us#form">
+              <Button
+                variant="default"
+                className="rounded-full font-objectivity group bg-white text-foreground font-light text-md w-fit px-5 flex items-center gap-3 hover:bg-foreground hover:text-background transition-colors h-auto"
+              >
+                Get free quote
+                <Image
+                  src="/images/svg/arrow.svg"
+                  alt="arrow right"
+                  width={1920}
+                  height={1080}
+                  quality={100}
+                  className="object-contain size-10 group-hover:translate-x-1 transition-transform"
+                />
+              </Button>
+            </Link>
+          </motion.div>
         </div>
-      </motion.div>
+      </div>
       <div className="flex h-full relative xl:ml-30 z-10">
         {image ? (
           <Image
