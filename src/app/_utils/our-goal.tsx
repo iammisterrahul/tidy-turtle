@@ -24,7 +24,7 @@ const OurGoal = () => {
             alt="star"
             width={1920}
             height={1080}
-            quality={100}
+            unoptimized
             className="absolute right-12 top-5 lg:relative lg:justify-self-start lg:self-start size-10"
           />
         </div>
@@ -35,7 +35,7 @@ const OurGoal = () => {
             alt="arrow right"
             width={1920}
             height={1080}
-            quality={100}
+            unoptimized
             className="ml-2 size-10 group-hover:translate-x-1 transition-transform"
           />
         </Button>
@@ -45,7 +45,7 @@ const OurGoal = () => {
         alt="logo"
         width={1920}
         height={1080}
-        quality={100}
+        unoptimized
         className="hidden xl:block object-contain size-30 self-center justify-self-end"
       />
     </motion.div>

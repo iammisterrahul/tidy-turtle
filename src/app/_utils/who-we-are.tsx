@@ -81,7 +81,7 @@ const WhoWeAre = () => {
                 alt="star"
                 width={1920}
                 height={1080}
-                quality={100}
+                unoptimized
                 className="object-contain size-10 m-2"
               />
             </div>

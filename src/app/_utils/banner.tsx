@@ -25,7 +25,7 @@ const Banner = ({
             animate={inView ? { opacity: 1, x: 0 } : { opacity: 0, x: -40 }}
             ref={ref}
             transition={{ duration: 0.8, ease: "easeOut" }}
-            className="font-objectivity lg:absolute lg:top-0 font-bold whitespace-nowrap text-2xl xl:text-4xl"
+            className="font-objectivity lg:absolute lg:top-0 font-bold whitespace-nowrap text-xl xl:text-2xl"
           >
             Reliable <span className="italic font-[times]">Cleaning</span>{" "}
             Service
@@ -55,7 +55,7 @@ const Banner = ({
                   alt="arrow right"
                   width={1920}
                   height={1080}
-                  quality={100}
+                  unoptimized
                   className="object-contain size-10 group-hover:translate-x-1 transition-transform"
                 />
               </Button>
@@ -63,7 +63,7 @@ const Banner = ({
           </motion.div>
         </div>
       </div>
-      <div className="flex h-full relative xl:ml-30 z-10">
+      <div className="flex h-full w-fit relative xl:ml-30 z-10">
         {image ? (
           <Image
             src={image}
@@ -71,7 +71,7 @@ const Banner = ({
             alt="Hero Image"
             width={1920}
             height={1080}
-            quality={100}
+            unoptimized
           />
         ) : (
           <Carousel
@@ -93,7 +93,7 @@ const Banner = ({
               alt="google review"
               width={1920}
               height={1080}
-              quality={100}
+              unoptimized
               className="object-contain size-10"
             />
             <div className="flex flex-col">
@@ -119,7 +119,7 @@ const Banner = ({
             alt="whatsapp"
             width={1920}
             height={1080}
-            quality={100}
+            unoptimized
             className="object-contain size-10 right-2 xl:size-20 xl:right-0 xl:bottom-10"
           />
         </a>

@@ -44,7 +44,7 @@ const WhatWeCanDo = () => {
             alt="people"
             width={1920}
             height={1080}
-            quality={100}
+            unoptimized
             className="object-contain w-fit h-fit"
           />
         </div>
@@ -64,7 +64,7 @@ const WhatWeCanDo = () => {
               alt="card-1"
               height={1080}
               width={1920}
-              quality={100}
+              unoptimized
               className="object-contain w-full"
             />
             <h3 className="font-objectivity text-xl lg:text-2xl">
@@ -80,7 +80,7 @@ const WhatWeCanDo = () => {
                 alt="arrow right"
                 width={1920}
                 height={1080}
-                quality={100}
+                unoptimized
                 className="object-contain size-8 group-hover:translate-x-1 transition-transform"
               />
             </Button>
@@ -100,7 +100,7 @@ const WhatWeCanDo = () => {
               alt="card-2"
               height={1080}
               width={1920}
-              quality={100}
+              unoptimized
               className="object-contain w-full"
             />
             <h3 className="font-objectivity text-xl lg:text-2xl">
@@ -116,7 +116,7 @@ const WhatWeCanDo = () => {
                 alt="arrow right"
                 width={1920}
                 height={1080}
-                quality={100}
+                unoptimized
                 className="object-contain size-8 group-hover:translate-x-1 transition-transform"
               />
             </Button>
@@ -136,7 +136,7 @@ const WhatWeCanDo = () => {
               alt="card-3"
               height={1080}
               width={1920}
-              quality={100}
+              unoptimized
               className="object-contain w-full"
             />
             <h3 className="font-objectivity text-xl lg:text-2xl">
@@ -152,7 +152,7 @@ const WhatWeCanDo = () => {
                 alt="arrow right"
                 width={1920}
                 height={1080}
-                quality={100}
+                unoptimized
                 className="object-contain size-8 group-hover:translate-x-1 transition-transform"
               />
             </Button>
@@ -172,7 +172,7 @@ const WhatWeCanDo = () => {
               alt="card-4"
               height={1080}
               width={1920}
-              quality={100}
+              unoptimized
               className="object-contain w-full"
             />
             <h3 className="font-objectivity text-xl lg:text-2xl">
@@ -188,7 +188,7 @@ const WhatWeCanDo = () => {
                 alt="arrow right"
                 width={1920}
                 height={1080}
-                quality={100}
+                unoptimized
                 className="object-contain size-8 group-hover:translate-x-1 transition-transform"
               />
             </Button>

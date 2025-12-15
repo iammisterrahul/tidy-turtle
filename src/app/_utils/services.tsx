@@ -39,7 +39,7 @@ const Services = () => {
               alt="checkmark"
               width={1920}
               height={1080}
-              quality={100}
+              unoptimized
               className="object-contain size-10 mb-2"
             />
           </div>
@@ -55,7 +55,7 @@ const Services = () => {
               alt="arrow"
               width={1920}
               height={1080}
-              quality={100}
+              unoptimized
               className="object-contain size-10 group-hover:translate-x-1 transition-transform duration-300"
             />
           </div>
