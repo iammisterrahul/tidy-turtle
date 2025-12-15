@@ -36,7 +36,7 @@ const ServiceListCard = ({from= 'home'}: {from?: 'home' | 'about'}) => {
                 alt="checkmark"
                 width={1920}
                 height={1080}
-                quality={100}
+                unoptimized
                 className="object-contain size-5"
               />
               <p className="font-gothic">{item}</p>
@@ -54,7 +54,7 @@ const ServiceListCard = ({from= 'home'}: {from?: 'home' | 'about'}) => {
                 alt="checkmark"
                 width={1920}
                 height={1080}
-                quality={100}
+                unoptimized
                 className="object-contain size-5"
               />
               <p className="font-gothic">{item}</p>

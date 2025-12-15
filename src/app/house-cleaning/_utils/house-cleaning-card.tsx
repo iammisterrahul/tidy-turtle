@@ -40,7 +40,7 @@ const HouseCleaningCard = () => {
             alt="card-3"
             width={1920}
             height={1080}
-            quality={100}
+            unoptimized
             className="object-contain w-full"
           />
           <h3 className="font-objectivity text-xl lg:text-2xl">

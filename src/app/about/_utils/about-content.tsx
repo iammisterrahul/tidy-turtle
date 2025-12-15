@@ -29,7 +29,7 @@ const AboutContent = ({ from = "home" }: { from: "home" | "about" }) => {
           alt="about us image"
           width={1920}
           height={1080}
-          quality={100}
+          unoptimized
           className="object-contain max-h-[700px] w-full xl:rounded-l-[30px]"
         />
       </div>

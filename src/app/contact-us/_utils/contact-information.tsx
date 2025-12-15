@@ -42,7 +42,7 @@ const ContactInformation = () => {
                 alt="instagram"
                 width={1920}
                 height={1080}
-                quality={100}
+                unoptimized
                 className="object-contain size-8 mt-4 mr-4 cursor-pointer"
               />
             </a>
@@ -52,7 +52,7 @@ const ContactInformation = () => {
                 alt="linkedin"
                 width={1920}
                 height={1080}
-                quality={100}
+                unoptimized
                 className="object-contain size-8 mt-4 mr-4 cursor-pointer"
               />
             </a>

@@ -21,7 +21,7 @@ const HomeForm = () => {
             alt="card 5"
             width={1920}
             height={1080}
-            quality={100}
+            unoptimized
             className="object-contain w-full h-full"
           />
           <div className="bg-black text-white font-objectivity p-6 xl:h-full rounded-[30px] w-full">
@@ -38,7 +38,7 @@ const HomeForm = () => {
                 alt="guarantee seal"
                 width={100}
                 height={100}
-                quality={100}
+                unoptimized
                 className="object-contain size-10 mr-4"
               />
             </div>
