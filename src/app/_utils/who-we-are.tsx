@@ -27,7 +27,7 @@ const WhoWeAre = () => {
         animate={inView2 ? { opacity: 1, y: 0 } : { opacity: 0, y: +50 }}
         transition={{ duration: 0.6, ease: "easeOut" }}
         ref={ref2}
-        className="flex flex-col gap-10 xl:grid xl:grid-cols-2 mx-3 md:mx-0 my-2 xl:gap-7 2xl:gap-10"
+        className="flex flex-col gap-10 lg:grid lg:grid-cols-2 mx-3 md:mx-0 my-2 lg:gap-7 2xl:gap-10"
       >
         <div className="flex flex-col gap-10">
           <h3 className="font-gothic font-normal text-background text-3xl xl:text-4xl">
@@ -53,7 +53,7 @@ const WhoWeAre = () => {
           </div>
         </div>
         <ServiceListCard from={'home'} />
-        <div className="relative bg-background rounded-[30px]">
+        <div className="relative flex flex-col-reverse bg-background rounded-[30px]">
           <Image
             src="/images/images-4x/hero-3.webp"
             alt="who we are image"
@@ -63,7 +63,7 @@ const WhoWeAre = () => {
           />
           <div className="absolute inset-0 bg-linear-to-t from-background via-background/10 to-transparent rounded-3xl"></div>
         </div>
-        <div className="flex flex-col-reverse xl:grid xl:grid-rows-2 gap-5 xl:gap-2">
+        <div className="flex flex-col-reverse lg:grid lg:grid-rows-2 gap-5 lg:gap-2">
           <Image
             src="/images/images-4x/hero-4.png"
             alt="who we are image"
