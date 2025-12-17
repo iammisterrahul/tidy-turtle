@@ -45,7 +45,7 @@ const WhatWeCanDo = () => {
             width={1920}
             height={1080}
             unoptimized
-            className="object-contain w-fit h-fit"
+            className="object-contain w-fit h-18 lg:h-fit"
           />
         </div>
       </motion.div>

@@ -161,6 +161,7 @@ export default function Carousel({
                             position: "relative",
                             userSelect: "none",
                             height: "100%",
+                            aspectRatio: "1 / 1",
                         }}
                         aria-hidden={i !== index}
                     >
@@ -170,7 +171,7 @@ export default function Carousel({
                             sizes="100vw"
                             width={1920}
                             height={1080}
-                            className="object-cover w-full h-full"
+                            className="object-contain w-full h-full"
                             draggable={false}
                         />
                     </div>

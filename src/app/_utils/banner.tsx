@@ -17,27 +17,27 @@ const Banner = ({
   const ref = React.useRef(null);
   const inView = useInView(ref, { once: true });
   return (
-    <div className="flex flex-col-reverse xl:flex-row h-full items-center justify-between container m-auto relative">
-      <div className="my-4 flex flex-col gap-6 mx-2 md:mx-0 py-20 xl:py-0">
+    <div className="flex flex-col-reverse lg:flex-row h-full items-center justify-between container m-auto relative">
+      <div className="my-4 flex flex-col gap-6 mx-2 md:mx-0 py-20 lg:py-0">
         <div className="flex flex-col gap-6 -mt-50 md:mt-0 z-20">
           <motion.h3
             initial={{ opacity: 0, x: -40 }}
             animate={inView ? { opacity: 1, x: 0 } : { opacity: 0, x: -40 }}
             ref={ref}
             transition={{ duration: 0.8, ease: "easeOut" }}
-            className="font-objectivity lg:absolute lg:top-0 font-bold whitespace-nowrap text-xl xl:text-2xl"
+            className="font-objectivity lg:absolute lg:top-0 font-bold whitespace-nowrap text-xl lg:text-2xl"
           >
             Reliable <span className="italic font-[times]">Cleaning</span>{" "}
             Service
           </motion.h3>
           <motion.div
-            className="flex flex-col gap-6"
+            className="flex flex-col gap-6 lg:min-w-[400px]"
             initial={{ opacity: 0, x: -40 }}
             animate={inView ? { opacity: 1, x: 0 } : { opacity: 0, x: -40 }}
             ref={ref}
             transition={{ duration: 0.8, ease: "easeOut" }}
           >
-            <h2 className="font-gothic font-normal text-3xl xl:text-5xl leading-8 lg:leading-14">
+            <h2 className="font-gothic font-normal text-3xl lg:text-5xl leading-8 lg:leading-14">
               Let us take <br />
               care of the <br />
               <span className="text-4xl xl:text-5xl font-bold text-background [-webkit-text-stroke-width:0.5px] [-webkit-text-stroke-color:black]">
@@ -78,6 +78,8 @@ const Banner = ({
             images={[
               { src: "/images/images-4x/hero-1.webp" },
               { src: "/images/images-4x/hero-6.webp" },
+              { src: "/images/images-4x/hero-11.webp" },
+              { src: "/images/images-4x/hero-12.webp" },
             ]}
             interval={5000}
             showControls={false}
@@ -107,12 +109,11 @@ const Banner = ({
           </div>
         </div>
       )}
-      <div>
+      <div className="flex flex-col items-center justify-center gap-2 fixed top-40 right-5 xl:right-10 z-50 xl:gap-6">
         <a
           href="https://wa.me/+918606201067"
           target="_blank"
           rel="noopener noreferrer"
-          className="fixed top-40 right-5 xl:right-10 z-50"
         >
           <Image
             src="/images/svg/whatsapp.svg"
@@ -121,6 +122,20 @@ const Banner = ({
             height={1080}
             unoptimized
             className="object-contain size-10 right-2 xl:size-20 xl:right-0 xl:bottom-10"
+          />
+        </a>
+        <a
+          href="tel:+918606201067"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <Image
+            src="/images/svg/call.svg"
+            alt="call"
+            width={1920}
+            height={1080}
+            unoptimized
+            className="object-contain size-14 right-2 xl:size-28 xl:right-0 xl:bottom-10"
           />
         </a>
       </div>

@@ -54,8 +54,8 @@ const HomeFooter = ({ position = "start" }: { position?: "start" | "end" }) => {
             Door no-5D 5th Floor, BCG Residency tower, <br />
             Seaport - Airport Rd, opp. to CSEZ, Kakkanad, <br />
             Kochi, Kerala 682037 <br />
-            <a href="mailto:info@thetidyturtle.com">
-              info@thetidyturtle.com
+            <a href="mailto:info@thetidyturtle.in">
+              info@thetidyturtle.in
             </a>{" "}
             <br />
             <a href="tel:+918606201067">+91 860 620 1067</a>

@@ -20,7 +20,7 @@ const ContactInformation = () => {
           </div>
           <div className="flex flex-col gap-5">
             <h2 className="text-2xl text-background">Email Us</h2>
-            <a href="mailto:info@thetidyturtle.com">info@thetidyturtle.com</a>
+            <a href="mailto:info@thetidyturtle.in">info@thetidyturtle.in</a>
           </div>
           <div className="flex flex-col gap-5">
             <h2 className="text-2xl text-background">Call Us</h2>
