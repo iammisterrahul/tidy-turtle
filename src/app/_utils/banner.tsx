@@ -67,7 +67,7 @@ const Banner = ({
         {image ? (
           <Image
             src={image}
-            className="flex self-end w-full h-full object-contain"
+            className="flex self-end w-full h-full object-contain aspect-square"
             alt="Hero Image"
             width={1920}
             height={1080}
